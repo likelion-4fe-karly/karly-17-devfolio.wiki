@@ -8,12 +8,15 @@
 최보영: [cbby1212@gmail.com](mailto:cbby1212@gmail.com)<br />
 - 자신있는 분야 : html/css<br /> 
 - 프로젝트 시 가장 중요하게 생각하는 부분 : 프로젝트 구성 및 관리, 웹 표준 마크업 & 스타일링, 메인 페이지 요구사항(기능구현), 웹 프로그래밍(데이터뿌리기), 웹 접근성
+
 신선영: [tlstjsdud566@naver.com](mailto:tlstjsdud566@naver.com)<br />
 - 자신있는 분야 : html/css<br /> 
 - 프로젝트 시 가장 중요하게 생각하는 부분 : 프로젝트 구성 및 관리, 웹 표준 마크업 & 스타일링, 웹 프로그래밍, 메인 페이지 요구사항, 웹 접근성
+
 심유미: [gkghgkgh0@naver.com](mailto:gkghgkgh0@naver.com)<br />
 - 자신있는 분야 : html/css<br /> 
 - 프로젝트 시 가장 중요하게 생각하는 부분 : 완성...✨, 웹접근성, 개인성장, 프로그래밍, 마크업
+
 함종석: [irang4605@naver.com](mailto:irang4605@naver.com)<br />
 - 자신있는 분야 : html/css js<br /> 
 - 프로젝트 시 가장 중요하게 생각하는 부분 : 메인 페이지 요구사항(기능구현), 웹 표준 마크업 & 스타일링, 웹 프로그래밍(기능구현), 프로젝트 구성 및 관리(Git), 완성도
