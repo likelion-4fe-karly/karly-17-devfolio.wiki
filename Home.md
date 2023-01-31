@@ -2,7 +2,7 @@
 <body>
 
 
-일 | 월 | 화 | 수 | 목 | 금 | 토
+일|월|화|수|목|금|토
 -- | -- | -- | -- | -- | -- | -- |
 30 | 31 | 1 | 2 | 3
 cbby1212@gmail.com | tlstjsdud566@naver.com | dlrudgh1303@gmail.com | gkghgkgh0@naver.com | irang4605@naver.com
