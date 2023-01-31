@@ -37,12 +37,5 @@ karly-17-devfolio 프로젝트의 wiki페이지에 오신 걸 환영합니다.�
 
 
 
-
-
-
-
-
-
-
 </body>
 </html>
