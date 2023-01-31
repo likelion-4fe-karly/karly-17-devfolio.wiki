@@ -23,6 +23,6 @@
 - [2023년2월04일 ~ 2023년2월05일 ](/)
 
 ## Ground Rule
-- [git commit 규칙](/)
+- [git commit 규칙](https://github.com/likelion-4fe-karly/karly-17-devfolio/wiki/github-%EC%BB%A4%EB%B0%8B%EB%A9%94%EC%8B%9C%EC%A7%80-%EC%BB%A8%EB%B2%A4%EC%85%98)
 - [코딩 컨벤션](/)
 - [네이밍 컨벤션](/)
