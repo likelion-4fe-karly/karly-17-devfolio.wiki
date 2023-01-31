@@ -1,8 +1,8 @@
 <html>
 <body>
 
-karly-17-devfolio 프로젝트의 wiki페이지에 오신 걸 환영합니다.🤗
-이곳은 프로젝트 소개, 과정의 기록, 스프린트 회의 등등 프로젝트의 모든 기록들이 있습니다.🎊
+karly-17-devfolio 프로젝트의 wiki페이지에 오신 걸 환영합니다.🤗<br /> 
+이곳은 프로젝트 소개, 스프린트 과정의 기록 등등 프로젝트의 모든 기록을 남기는 공간입니다.🎊
 
 ## 💡프로젝트 구성원<br />
 이경호: [dlrudgh1303@gmail.com](mailto:dlrudgh1303@gmail.com)<br /> 
