@@ -1,11 +1,11 @@
 <html>
 <body>
 
-이경호: <br />
-최보영: <br />
-신선영: <br />
-심유미: <br />
-함종석: <br />
+이경호: <br /> [dlrudgh1303@gmail.com](mailto:dlrudgh1303@gmail.com)
+최보영: <br /> [cbby1212@gmail.com](mailto:cbby1212@gmail.com)
+신선영: <br /> [tlstjsdud566@naver.com](mailto:tlstjsdud566@naver.com)
+심유미: <br /> [gkghgkgh0@naver.com](mailto:gkghgkgh0@naver.com)
+함종석: <br /> [irang4605@naver.com](mailto:irang4605@naver.com)
 
 
 
