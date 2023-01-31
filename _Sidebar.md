@@ -41,4 +41,4 @@
 
 ## Ground Rule
 - [git commit 규칙](/)
-- [코드 컨벤션](/)
+- [코드 컨벤션](https://github.com/likelion-4fe-karly/karly-17-devfolio/wiki/%EC%BD%94%EB%94%A9-%EC%BB%A8%EB%B2%A4%EC%85%98)
