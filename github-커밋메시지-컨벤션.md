@@ -14,7 +14,7 @@ Refactor: 코드 리팩토링
 
 Test : 테스트
 
-Modify : 코드 변경 
+Modify : 수정사항 및 코드 변경
 
 Access : 접근성 관련 개발 
 
