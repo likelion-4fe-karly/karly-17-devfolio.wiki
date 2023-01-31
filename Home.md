@@ -2,7 +2,7 @@
 <body>
 
 
-최보영 | 신선영 | 이경호 | 심유미🐶 | 함종석
+일 | 월 | 화 | 수 | 목
 -- | -- | -- | -- | --
 컬리 | 컬리 | 컬리 | 🦄컬리🦄 | 컬리
 cbby1212@gmail.com | tlstjsdud566@naver.com | dlrudgh1303@gmail.com | gkghgkgh0@naver.com | irang4605@naver.com
@@ -15,7 +15,7 @@ html/css | html/css/js | javascript | html/css | html/css js
 웹 접근성 | 웹 접근성 | 웹 접근성 | 마크업 | 완성도
 
 
-## 1월 ~ 2월 
+1월 ~ 2월 
 일| 월 | 화 | 수 | 목 | 금  토
 -- | -- | -- | -- | --
 
