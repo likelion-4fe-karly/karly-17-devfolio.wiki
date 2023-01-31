@@ -2,24 +2,19 @@
 
 ## ex) [feat] : 로그인 기능 추가
 
-Feat: 새로운 기능 추가 
+Feature : 새로운 기능 추가
 
-Bugfix : 버그 수정
+Bugfix : 버그 발견
 
-Dogs : 문서 수정 
+Documentation : 문서 수정
 
-Style : 스타일 변경 , 로직상의 변화가 아닌 단순 코드 수정 (세미콜론 수정 등)
-
-Refactor: 코드 리팩토링 
+Refactor : 코드 리펙토링
 
 Test : 테스트
 
 Modify : 수정사항 및 코드 변경
 
-Access : 접근성 관련 개발 
-
-Build : 새로운 라이브러리 혹은 패키지 설치.
-
+Accessibility : 웹접근성
 
 
 1. 커밋 메시지만 봐도 어떤 기능인지 한눈에 알아 볼 수 있게 작성 해주시기 바랍니다.
