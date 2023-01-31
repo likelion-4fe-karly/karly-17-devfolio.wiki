@@ -1,6 +1,6 @@
 ## [Home](https://github.com/likelion-4fe-karly/karly-17-devfolio/wiki)
 
-## [Product Backlog](/)
+## [Product Backlog](https://github.com/likelion-4fe-karly/karly-17-devfolio/wiki/Product-BackLog)
 
 ## Progress
 
