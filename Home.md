@@ -35,7 +35,7 @@ karly-17-devfolio 프로젝트의 wiki페이지에 오신 걸 환영합니다.�
 
 일|월|화|수|목|금|토
 -- | -- | -- | -- | -- | -- | -- |
-[31](https://github.com/likelion-4fe-karly/karly-17-devfolio/wiki/2023%EB%85%84-1%EC%9B%94-31%EC%9D%BC-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC-%ED%9A%8C%EC%9D%98) | [1](/) | [2](/) | [3](/) | [4](/)
+[29](/) | [30](/) |[31](https://github.com/likelion-4fe-karly/karly-17-devfolio/wiki/2023%EB%85%84-1%EC%9B%94-31%EC%9D%BC-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC-%ED%9A%8C%EC%9D%98) | [1](/) | [2](/) | [3](/) | [4](/)
 [5](/) | [6](/) | [7](/) | [8](/) | [9](/) |
 
 
