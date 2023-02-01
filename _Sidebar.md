@@ -9,7 +9,7 @@
 <div markdown="1">
 
 - [2023년 1월 31일](https://github.com/likelion-4fe-karly/karly-17-devfolio/wiki/2023%EB%85%84-1%EC%9B%94-31%EC%9D%BC-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC-%ED%9A%8C%EC%9D%98)
-- [2023년 2월 1일](/)
+- [2023년 2월 1일](https://github.com/likelion-4fe-karly/karly-17-devfolio/wiki/%EB%B3%B4%EC%98%81%EB%8B%98%ED%95%9C%ED%85%8C-%ED%8C%A8%EC%8A%A4)
 - [2023년 2월 2일](/)
 - [2023년 2월 3일](/)
 - [2023년 2월 4일](/)
