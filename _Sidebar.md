@@ -27,8 +27,6 @@
 
 - [Term1 23/02/02](https://github.com/likelion-4fe-karly/karly-17-devfolio/wiki/Term1-%EC%8A%A4%ED%94%84%EB%A6%B0%ED%8A%B8-%ED%9A%8C%EC%9D%98)
 - [Term2 23/02/05](/)
-- [Term3 23/02/08](/)
-- [Term4 23/02/09](/)
 </div>
 </details>
 
@@ -37,9 +35,8 @@
 <div markdown="1">
 
 - [Term1 23/01/31 ~ 23/02/02](https://github.com/likelion-4fe-karly/karly-17-devfolio/wiki/Term1-%EC%A3%BC%EA%B0%84-%EC%8A%A4%ED%94%84%EB%A6%B0%ED%8A%B8-%ED%9A%8C%EA%B3%A0)
-- [Term2 23/02/03 ~ 23/02/05](/)
-- [Term3 23/02/06 ~ 23/02/08](/)
-- [Term9 23/02/09](/)
+- [Term2 23/02/03 ~ 23/02/09](/)
+
 </div>
 </details>
 
